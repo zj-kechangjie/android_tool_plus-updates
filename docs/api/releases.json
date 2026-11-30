@@ -1,6 +1,28 @@
 {
   "releases": [
     {
+      "version": "1.0.23",
+      "title": "AndroidADBTool 1.0.23 · 环境提醒与调试操作优化",
+      "published": "2026-11-30T05:48:19Z",
+      "notes": "1. 统一调试应用选择：快捷功能、LogCat 和问题复现同步当前应用，并按手机保留选择。\n\n2. 问题复现支持一键开始与一键导出，记住录屏和截图选项，自动保存到默认目录，同名导出自动编号。\n\n3. 常用功能新增不保留活动、系统语言设置入口；布局边界和不保留活动同步手机真实开关状态。\n\n4. 已连接设备栏新增环境提醒，集中查看布局边界、不保留活动、系统时间和网络状态，提醒位置固定且不遮挡页面。\n\n5. 录屏面板和常用功能新增触摸点、指针位置独立开关；受限设备自动操作设置页切换后返回原页面，已在 OPPO 实测。\n\n6. 优化录屏面板布局，减少状态读取、设备信息和视频切换造成的按钮换行与预览区跳动。\n\n7. Windows x64 测试版同步更新；部分 Mac 原生录屏编辑能力仍未适配 Windows。\n",
+      "url": "https://github.com/zj-kechangjie/android_tool_plus-updates/releases/tag/v1.0.23",
+      "files": [],
+      "assets": [
+        {
+          "name": "AndroidADBTool-1.0.23-20261130133645-AppleSilicon.dmg",
+          "size": 62249160,
+          "url": "https://github.com/zj-kechangjie/android_tool_plus-updates/releases/download/v1.0.23/AndroidADBTool-1.0.23-20261130133645-AppleSilicon.dmg",
+          "platform": "macos"
+        },
+        {
+          "name": "AndroidADBTool-1.0.23-Windows-x64-Preview.zip",
+          "size": 32180474,
+          "url": "https://github.com/zj-kechangjie/android_tool_plus-updates/releases/download/v1.0.23/AndroidADBTool-1.0.23-Windows-x64-Preview.zip",
+          "platform": "windows"
+        }
+      ]
+    },
+    {
       "version": "1.0.22",
       "title": "AndroidADBTool 1.0.22 · 扫码连接与截图录屏优化",
       "published": "2026-11-27T06:57:01Z",

@@ -75,7 +75,9 @@
     <li><b>查看录屏</b>。没在录的时候，按钮是这个名字。打开已经录好的画面。</li>
     <li><b>截图与编辑</b>。抓当前画面后可标注、识别文字和对比截图。默认线宽为 3px；点「重新截图」直接更新当前画面，成功后替换旧标注，失败则保留已有编辑。复制成功会出现提示。</li>
     <li><b>自定义</b>。自己挑哪些按钮放进常用功能。</li>
-    <li><b>布局边界</b>。查看布局边界。</li>
+    <li><b>布局边界、不保留活动</b>。显示手机当前开关状态，点击即可切换。也可以从常用功能快捷打开系统语言设置。</li>
+    <li><b>触摸点、指针位置</b>。分别显示触摸圆点、坐标和轨迹，录屏面板也可随时切换。受限手机会自动短暂进入设置页操作，再返回原页面；请保持手机解锁。</li>
+    <li><b>环境提醒</b>。已连接设备栏提示异常测试环境，点击展开查看系统时间、网络和开发者选项状态。</li>
     <li><b>进系统设置</b>。打开手机的系统设置。</li>
     <li><b>进开发者模式</b>。打开开发者选项。</li>
     <li><b>查看设备概况</b>。看这台手机的概况。</li>
@@ -102,12 +104,12 @@
     <li><b>底部提示</b>。点画面后可以用键盘。右键返回，中键主页。把 APK 拖进画面可以安装。</li>
   </ol></div></details><details class="usage-topic" id="usage-s9"><summary><span class="usage-number">03</span><span class="usage-heading"><strong>问题复现</strong><span>记录一次问题。可以同时留画面和日志，再导出问题包。</span></span><span class="usage-toggle"><span class="usage-expand">展开步骤</span><span class="usage-collapse">收起步骤</span><span class="usage-chevron" aria-hidden="true">⌄</span></span></summary><div class="usage-content"><figure><img src="./manual/fig-07.jpg" alt="问题复现" loading="lazy"></figure><ol class="usage-steps">
     <li><b>打开历史会话</b>。回到以前记过的一次。</li>
-    <li><b>选择调试应用</b>。没选不能开始。选错包，日志会对不上。</li>
+    <li><b>选择调试应用</b>。自动沿用快捷功能或 LogCat 选择的应用，也可以在这里更换。选错包，日志会对不上。</li>
     <li><b>保存位置</b>。这一次的文件放在哪。可以更改。</li>
-    <li><b>开始记录</b>。从这一刻记。先把手机摆到复现前的页面再点。</li>
+    <li><b>开始记录</b>。先把手机摆到复现前的页面，再一键开始。文件默认保存在文档目录，录屏和截图选项会记住。</li>
     <li><b>同时录屏 · 日志自动采集</b>。勾上后，这一段画面和日志在同一个问题里。</li>
     <li><b>问题标记</b>。复现发生的那一下点一下，后面对日志有个时间点。可以搜标记描述。</li>
-    <li><b>导出问题包</b>。导出的是这一次的包，不是整个日志缓冲。旁边可以查看录屏、打开会话文件。</li>
+    <li><b>导出问题包</b>。结束记录后，一键导出本次会话 ZIP，同名文件自动编号。旁边可以查看录屏、打开会话文件。</li>
   </ol></div></details><details class="usage-topic" id="usage-s-env"><summary><span class="usage-number">04</span><span class="usage-heading"><strong>测试环境</strong><span>给真机造测试条件。网络里可以科学上网，也可以模拟弱网。</span></span><span class="usage-toggle"><span class="usage-expand">展开步骤</span><span class="usage-collapse">收起步骤</span><span class="usage-chevron" aria-hidden="true">⌄</span></span></summary><div class="usage-content"><figure><img src="./manual/fig-04.jpg" alt="测试环境" loading="lazy"></figure><ol class="usage-steps">
     <li><b>网络</b>。第四个页。科学上网和弱网模拟都在这里。</li>
     <li><b>网站上的链接</b>。Clash、Base64、sing-box，或公开节点。公开节点不保证能连上。点一下就填上。</li>
