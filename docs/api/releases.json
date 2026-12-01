@@ -1,6 +1,28 @@
 {
   "releases": [
     {
+      "version": "1.0.24",
+      "title": "AndroidADBTool 1.0.24 · 找手机、截图录屏与网络优化",
+      "published": "2026-12-01T11:44:19Z",
+      "notes": "找手机新增团队共享连接记录、商品名与型号代码展示、序列号关联资产；已关联资产优先按实际系统版本筛选，保留原登记版本。\n找手机支持使用人、电脑名、序列号和资产号搜索；同型号分组比较，每台显示资产号、系统版本、连接状态和最近三位使用人，重复重连动态合并。\n系统筛选支持快捷区间和自定义最低/最高版本，状态收进更多筛选；同型号分组可折叠且不拆页。\n截图编辑新增吸色笔、自动滚动长截图和普通拼图，支持连续截图、导入图片、拖动排序、横纵向及最多六列布局，边框默认开启。\nMac 录屏优先展示保存与导出，支持复制视频和快速裁剪；问题复现新增崩溃自动取证，保存日志、截图并一键导出。\n常用功能新增手机公网出口 IP 与国家检测；VPN 增加国家线路预检、同国自动换线，并修复部分 ClashX 订阅返回 HTTP 403 的客户端兼容问题。\n局域网快传新增传输记录清理，保留未完成传输的续传能力。\nWindows x64 测试版同步更新；部分 Mac 原生录屏编辑能力仍按平台限制提供。\n",
+      "url": "https://github.com/zj-kechangjie/android_tool_plus-updates/releases/tag/v1.0.24",
+      "files": [],
+      "assets": [
+        {
+          "name": "AndroidADBTool-1.0.24-20261201193500-AppleSilicon.dmg",
+          "size": 62436218,
+          "url": "https://github.com/zj-kechangjie/android_tool_plus-updates/releases/download/v1.0.24/AndroidADBTool-1.0.24-20261201193500-AppleSilicon.dmg",
+          "platform": "macos"
+        },
+        {
+          "name": "AndroidADBTool-1.0.24-Windows-x64-Preview.zip",
+          "size": 32314433,
+          "url": "https://github.com/zj-kechangjie/android_tool_plus-updates/releases/download/v1.0.24/AndroidADBTool-1.0.24-Windows-x64-Preview.zip",
+          "platform": "windows"
+        }
+      ]
+    },
+    {
       "version": "1.0.23",
       "title": "AndroidADBTool 1.0.23 · 环境提醒与调试操作优化",
       "published": "2026-11-30T05:48:19Z",
