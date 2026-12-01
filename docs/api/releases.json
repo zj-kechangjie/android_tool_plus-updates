@@ -1,6 +1,28 @@
 {
   "releases": [
     {
+      "version": "1.0.25",
+      "title": "AndroidADBTool 1.0.25 · 找手机开箱即用",
+      "published": "2026-12-01T11:57:19Z",
+      "notes": "Mac 与 Windows 统一内置找手机共享配置，从 GitHub 下载后首次使用只需填写自己的姓名。\n保留已有姓名、共享设置和资产关联；高级连接设置默认折叠。\n发布构建增加配置检查，缺少或无效配置时停止打包，避免再次发布未配好的安装包。\n",
+      "url": "https://github.com/zj-kechangjie/android_tool_plus-updates/releases/tag/v1.0.25",
+      "files": [],
+      "assets": [
+        {
+          "name": "AndroidADBTool-1.0.25-20261201194937-AppleSilicon.dmg",
+          "size": 62478448,
+          "url": "https://github.com/zj-kechangjie/android_tool_plus-updates/releases/download/v1.0.25/AndroidADBTool-1.0.25-20261201194937-AppleSilicon.dmg",
+          "platform": "macos"
+        },
+        {
+          "name": "AndroidADBTool-1.0.25-Windows-x64-Preview.zip",
+          "size": 32314983,
+          "url": "https://github.com/zj-kechangjie/android_tool_plus-updates/releases/download/v1.0.25/AndroidADBTool-1.0.25-Windows-x64-Preview.zip",
+          "platform": "windows"
+        }
+      ]
+    },
+    {
       "version": "1.0.24",
       "title": "AndroidADBTool 1.0.24 · 找手机、截图录屏与网络优化",
       "published": "2026-12-01T11:44:19Z",

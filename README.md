@@ -10,6 +10,8 @@ Mac 安装包适用于 Apple 芯片（M 系列），最低构建目标 macOS 11�
 
 [GitHub 图文文档](docs/usage.md) 也可直接查看。
 
+从 1.0.25 起，Mac 和 Windows 下载包统一预配“找手机”共享服务。首次进入“找手机”只需填写自己的姓名，不必填写地址或访问码；已有姓名与设置升级后保留。姓名用于联系同事，不是身份验证；持有安装包的人可以访问默认共享空间。
+
 ## 安装与更新
 
 1. 首次从 [Releases](https://github.com/zj-kechangjie/android_tool_plus-updates/releases) 下载 DMG，将应用拖入“应用程序”。
