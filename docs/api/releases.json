@@ -1,6 +1,28 @@
 {
   "releases": [
     {
+      "version": "1.0.26",
+      "title": "AndroidADBTool 1.0.26 · 找手机与网络连接体验优化",
+      "published": "2026-12-02T03:49:05Z",
+      "notes": "1. 找手机支持 Mi、Xiaomi、小米等品牌别名与中英文型号搜索，在线手机、资产列表和关联资产搜索保持一致。\n\n2. 突出当前使用人，区分在线、最近在线和未知状态；连接时间统一按服务器记录显示，本机未同步记录单独标注。\n\n3. 修复连接动态重复显示，支持搜索、时间范围和类型筛选；在线上报中断时显示最后在线时间，并与真正断开区分。\n\n4. VPN 线路来源读取失败时保留上次成功缓存，显示失败原因并支持重试，减少可选来源临时消失。\n\n5. Mac 和 Windows 安装包继续内置团队共享配置，同事只需填写姓名即可使用找手机共享功能。\n",
+      "url": "https://github.com/zj-kechangjie/android_tool_plus-updates/releases/tag/v1.0.26",
+      "files": [],
+      "assets": [
+        {
+          "name": "AndroidADBTool-1.0.26-20261202114142-AppleSilicon.dmg",
+          "size": 62496242,
+          "url": "https://github.com/zj-kechangjie/android_tool_plus-updates/releases/download/v1.0.26/AndroidADBTool-1.0.26-20261202114142-AppleSilicon.dmg",
+          "platform": "macos"
+        },
+        {
+          "name": "AndroidADBTool-1.0.26-Windows-x64-Preview.zip",
+          "size": 32333510,
+          "url": "https://github.com/zj-kechangjie/android_tool_plus-updates/releases/download/v1.0.26/AndroidADBTool-1.0.26-Windows-x64-Preview.zip",
+          "platform": "windows"
+        }
+      ]
+    },
+    {
       "version": "1.0.25",
       "title": "AndroidADBTool 1.0.25 · 找手机开箱即用",
       "published": "2026-12-01T11:57:19Z",
