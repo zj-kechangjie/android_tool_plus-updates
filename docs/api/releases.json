@@ -1,6 +1,28 @@
 {
   "releases": [
     {
+      "version": "1.0.27",
+      "title": "AndroidADBTool 1.0.27 · 截图画布与测试效率优化",
+      "published": "2026-12-07T06:13:02Z",
+      "notes": "1. 新增独立电脑截图入口，无需连接手机；Option + S 支持窗口悬停识别与拖动框选，截图后自动打开编辑器，可连续截图。\n\n2. 截图编辑器改为左右工具栏，扩大图片可视区域，优化缩放、截图来源切换和屏幕录制权限提示。\n\n3. 新增多图画布：连续截图自动追加，支持拖动缩放、横排/竖排/网格编排、整张复制与 PNG 导出、撤销重做和本机草稿恢复。\n\n4. 多图画布支持箭头、文字、矩形标注；标注随对应截图移动缩放，跨图箭头两端分别跟随，旧草稿自动补全关联。\n\n5. 保存位置的文件夹图标直接打开当前目录；更改保存目录时从当前路径进入选择器。\n\n6. 安装应用新增本机历史记录，可追溯目标设备、安装包、时间、结果和失败原因；安装完成后支持点击空白处关闭结果页。\n\n7. 找手机补充商品名与硬件型号映射、连接信息与分页交互，优化查找和团队使用记录展示。\n\n8. 找手机和设备概况新增 SD 卡状态与筛选，结合实机插卡检测、厂商规格和人工确认，检测结果持久化并同步团队。\n\n9. 导航栏新增反馈建议：提交问题或功能建议、附图、查看自己的反馈和处理回复；管理员可集中处理并接收 Telegram 通知。\n\n10. 阻止旧安装包覆盖已安装的较新版本，减少更新后反复提示更新；发布包继续内置团队共享配置，同事填写姓名即可使用。\n",
+      "url": "https://github.com/zj-kechangjie/android_tool_plus-updates/releases/tag/v1.0.27",
+      "files": [],
+      "assets": [
+        {
+          "name": "AndroidADBTool-1.0.27-20261207160000-AppleSilicon.dmg",
+          "size": 62063372,
+          "url": "https://github.com/zj-kechangjie/android_tool_plus-updates/releases/download/v1.0.27/AndroidADBTool-1.0.27-20261207160000-AppleSilicon.dmg",
+          "platform": "macos"
+        },
+        {
+          "name": "AndroidADBTool-1.0.27-Windows-x64-Preview.zip",
+          "size": 32497373,
+          "url": "https://github.com/zj-kechangjie/android_tool_plus-updates/releases/download/v1.0.27/AndroidADBTool-1.0.27-Windows-x64-Preview.zip",
+          "platform": "windows"
+        }
+      ]
+    },
+    {
       "version": "1.0.26",
       "title": "AndroidADBTool 1.0.26 · 找手机与网络连接体验优化",
       "published": "2026-12-02T03:49:05Z",
