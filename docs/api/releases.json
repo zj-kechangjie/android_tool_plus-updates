@@ -1,6 +1,28 @@
 {
   "releases": [
     {
+      "version": "1.0.28",
+      "title": "AndroidADBTool 1.0.28 · 自动下载更新与弱网修复",
+      "published": "2026-12-08T08:40:48Z",
+      "notes": "1. 移除项目问答入口、页面及相关组件，同步精简导航和使用说明。\n\n2. 多图画布入口移至“电脑截图”弹框，便于统一选择截图方式；截图编辑器仍保留醒目的画布切换入口，连续截图可自动追加。\n\n3. 修复部分 Android 手机空代理排除规则导致弱网启动失败的误判；已在小米 Mi 10T Pro（Android 11 / MIUI 12.5）验证限速、延迟及停止后代理恢复。\n\n4. Mac 新增默认开启的自动下载更新：启动时及运行期间每小时检查，后台优先下载增量包并校验签名，失败可回退完整包或重试。下载完成后在设置中提示“安装并重启”，支持保留缓存；不会自动安装、退出时安装或自动重启。\n",
+      "url": "https://github.com/zj-kechangjie/android_tool_plus-updates/releases/tag/v1.0.28",
+      "files": [],
+      "assets": [
+        {
+          "name": "AndroidADBTool-1.0.28-20261208180000-AppleSilicon.dmg",
+          "size": 61873120,
+          "url": "https://github.com/zj-kechangjie/android_tool_plus-updates/releases/download/v1.0.28/AndroidADBTool-1.0.28-20261208180000-AppleSilicon.dmg",
+          "platform": "macos"
+        },
+        {
+          "name": "AndroidADBTool-1.0.28-Windows-x64-Preview.zip",
+          "size": 32388131,
+          "url": "https://github.com/zj-kechangjie/android_tool_plus-updates/releases/download/v1.0.28/AndroidADBTool-1.0.28-Windows-x64-Preview.zip",
+          "platform": "windows"
+        }
+      ]
+    },
+    {
       "version": "1.0.27",
       "title": "AndroidADBTool 1.0.27 · 截图画布与测试效率优化",
       "published": "2026-12-07T06:13:02Z",
