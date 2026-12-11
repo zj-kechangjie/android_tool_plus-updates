@@ -1,6 +1,28 @@
 {
   "releases": [
     {
+      "version": "1.0.29",
+      "title": "AndroidADBTool 1.0.29 · 录屏裁剪与视频合并优化",
+      "published": "2026-12-11T11:28:05Z",
+      "notes": "1. 录屏编辑默认普通播放，可直接复制原视频；点击裁剪视频进入选区编辑，切回播放保留已添加片段。\n\n2. 裁剪使用一条缩略图时间轴，支持拖动选区、精确输入起止时间和连续添加片段；预览只播放当前选区。\n\n3. 片段列表新增起始画面缩略图，支持预览、重新裁剪、拖动排序、单独保存及多选保存；至少选择两段后可进入合并。\n\n4. 视频合并支持多选本地文件、直接从视频库添加、拖动排序及逐段裁短，保留原音频，横竖视频等比适配。\n\n5. 导出设置默认展示并由裁剪和合并共用，移除重复入口；独立片段计时归零，合并计时连续累加，不同来源视频也支持计时叠加。\n\n6. 保存后直接复制视频文件，便于粘贴到 Telegram；批量保存输出独立文件，重复导出不覆盖原视频，失败或取消保留已成功结果。\n\n7. 视频库新增直接删除入口，移至废纸篓并处理对应计时记录；录制辅助开关固定可见，优先放在视频侧边，窄窗口移到顶部。\n\n8. 优化拖动定位、连续播放及视频加载时的布局稳定性，移除耗时测量入口和重复操作提示。\n",
+      "url": "https://github.com/zj-kechangjie/android_tool_plus-updates/releases/tag/v1.0.29",
+      "files": [],
+      "assets": [
+        {
+          "name": "AndroidADBTool-1.0.29-20261211210000-AppleSilicon.dmg",
+          "size": 61916309,
+          "url": "https://github.com/zj-kechangjie/android_tool_plus-updates/releases/download/v1.0.29/AndroidADBTool-1.0.29-20261211210000-AppleSilicon.dmg",
+          "platform": "macos"
+        },
+        {
+          "name": "AndroidADBTool-1.0.29-Windows-x64-Preview.zip",
+          "size": 32422700,
+          "url": "https://github.com/zj-kechangjie/android_tool_plus-updates/releases/download/v1.0.29/AndroidADBTool-1.0.29-Windows-x64-Preview.zip",
+          "platform": "windows"
+        }
+      ]
+    },
+    {
       "version": "1.0.28",
       "title": "AndroidADBTool 1.0.28 · 自动下载更新与弱网修复",
       "published": "2026-12-08T08:40:48Z",
