@@ -1,6 +1,28 @@
 {
   "releases": [
     {
+      "version": "1.0.30",
+      "title": "AndroidADBTool 1.0.30 · 弱网一键配置与安全恢复",
+      "published": "2026-12-18T02:58:09Z",
+      "notes": "1. 弱网新增“配置并开始”：已适配的 realme RMX3357 / Android 12 可自动临时开启“禁止权限监控”，无需每次手动查找开关；首次配置前确认，需保持手机解锁。\n\n2. 停止弱网后先恢复代理，再还原本次更改的安全开关；手机原本已经开启的开关保持原样。\n\n3. 启动失败、自动到时及退出时共用恢复流程；断线、锁屏或自动操作未完成时保留恢复记录，重连原手机并解锁后可继续恢复。\n\n4. 修复原代理已经恢复却反复提示“待恢复”的问题，只有保存值和系统实际代理都一致才跳过重复写入；权限被手机拒绝时显示简明处理提示。\n\n5. 自动配置暂限已验证机型，其他型号保留手动设置入口，不自动改动无法确认的安全选项。\n",
+      "url": "https://github.com/zj-kechangjie/android_tool_plus-updates/releases/tag/v1.0.30",
+      "files": [],
+      "assets": [
+        {
+          "name": "AndroidADBTool-1.0.30-20261218120000-AppleSilicon.dmg",
+          "size": 62078903,
+          "url": "https://github.com/zj-kechangjie/android_tool_plus-updates/releases/download/v1.0.30/AndroidADBTool-1.0.30-20261218120000-AppleSilicon.dmg",
+          "platform": "macos"
+        },
+        {
+          "name": "AndroidADBTool-1.0.30-Windows-x64-Preview.zip",
+          "size": 32421204,
+          "url": "https://github.com/zj-kechangjie/android_tool_plus-updates/releases/download/v1.0.30/AndroidADBTool-1.0.30-Windows-x64-Preview.zip",
+          "platform": "windows"
+        }
+      ]
+    },
+    {
       "version": "1.0.29",
       "title": "AndroidADBTool 1.0.29 · 录屏裁剪与视频合并优化",
       "published": "2026-12-11T11:28:05Z",
